@@ -28,7 +28,7 @@
           inherit version;
           src = pkgs.lib.cleanSource ./.;
           subPackages = [ "cmd/protoc-gen-template" ];
-          vendorHash = "sha256-l4Vn2xxaAeVRVH1CWiUNcv93hlGvhW/fqTYr2npLs6g=";
+          vendorHash = "sha256-zHuZWvWY79L4xaF4UUIq8kuuGirU4nmrARhZ7SUemkk=";
           # The standard library only uses cgo for net and os/user, which fall
           # back to pure Go without it. The Linux binary is then static, so the
           # release asset runs on any distribution, not only under Nix.
